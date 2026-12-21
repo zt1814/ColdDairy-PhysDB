@@ -1,0 +1,78 @@
+{
+  "database": {
+    "total_papers": 742,
+    "english_papers": 662,
+    "chinese_papers": 80,
+    "markdown_tables": 2108,
+    "total_records": 2851,
+    "clean_records": 1690,
+    "quarantine_records": 1161,
+    "cold_saline_blind_spot_n": 3,
+    "cold_saline_blind_spot_pct": 0.11,
+    "zh_cold_region_lift_pct": 96.4,
+    "physical_flag_rate_a1_c5_pct": 27.01,
+    "total_flag_rate_a1_d2_pct": 40.72
+  },
+  "modeling": {
+    "qualified_target": "U1_biogas_ch4_pct (54 docs, 150 records)",
+    "leakage_delta_r2_range": [
+      0.34,
+      0.52
+    ],
+    "leakage_delta_rmse_pp_range": [
+      1.45,
+      2.51
+    ],
+    "m_mech_leakage_pp": 0.06,
+    "h1_split2_m_hyb_p": 0.191,
+    "h1_holdout_m_mono_p": 0.048,
+    "h2_lt10c_status": "unestimable (n_test = 0, min T = 12.0 C)",
+    "h2_lt15c_exploratory_rmse_pct": {
+      "M-hyb": 9.248,
+      "M-mono": 8.163,
+      "M-gam": 6.601
+    },
+    "treeshap_sign_concordance_pct": {
+      "M-mono": 71.4,
+      "M-hyb": 42.9
+    }
+  },
+  "freeze_thaw_and_ghg": {
+    "flood_critical_tds_tn": {
+      "Step0": 6.89,
+      "Step1": 9.02,
+      "Step2_FT": 5.281,
+      "contraction_pct": -40.9
+    },
+    "drip_critical_tds_tn": {
+      "Step1": 16.76,
+      "Step2_FT": 9.952,
+      "contraction_pct": -40.7
+    },
+    "sobol_total_order_top2": {
+      "alpha_TDS_EC": 0.3363,
+      "gamma_FT": 0.2419
+    },
+    "winter_cod_threshold_minus18C_g_L": {
+      "R_1.0": 41.3,
+      "R_2.5": 37.0,
+      "R_4.5": 35.8
+    },
+    "ar6_ghg_kg_co2eq_m3": {
+      "Pathway_A": 28.01,
+      "Pathway_B_net": 8.17,
+      "abatement": 19.82,
+      "abatement_pct": 70.4
+    },
+    "external_validation": {
+      "n_studies": 16,
+      "n_obs": 45,
+      "in_pi90": 43,
+      "coverage_pct": 95.6
+    }
+  },
+  "protocol_checksums": {
+    "PREREG.md": "66cf2ee628377b9b9d4c084b5952ad6c4a43aa435d767e0e0e8ce2a6d48905cf",
+    "prereg_shap_signs.csv": "e571387178138a8a48fd69606f089440cc6931c605ce26c6e3ae99ce28b8e895"
+  }
+}

@@ -1,0 +1,67 @@
+panel,series,x_or_param,y_or_median,p05_or_ci_low,p95_or_ci_high,note
+a_stepwise_shift,flood,step0_static_no_leaching_no_ft,6.892,4.977,9.653,Step 0: Static ($\gamma_{\mathrm{FT}} = 1$)
+a_stepwise_shift,flood,step1_leaching_no_freeze_thaw_gamma1,9.024,5.75,14.153,Step 1: Leaching ($\gamma_{\mathrm{FT}} = 1$)
+a_stepwise_shift,flood,step2_full_leaching_plus_freeze_thaw,5.281,3.011,8.767,Step 2: Freeze–thaw ($\gamma_{\mathrm{FT}} > 1$)
+a_stepwise_shift,drip,step0_static_no_leaching_no_ft,6.892,4.977,9.653,Step 0: Static ($\gamma_{\mathrm{FT}} = 1$)
+a_stepwise_shift,drip,step1_leaching_no_freeze_thaw_gamma1,16.76,10.842,25.908,Step 1: Leaching ($\gamma_{\mathrm{FT}} = 1$)
+a_stepwise_shift,drip,step2_full_leaching_plus_freeze_thaw,9.952,5.784,16.119,Step 2: Freeze–thaw ($\gamma_{\mathrm{FT}} > 1$)
+b_2d_psi1_contour,flood_step2_psi1,150.0,6.678,4.137,10.665,infeasible_p50=8.622;drip_step2_p50=11.314
+b_2d_psi1_contour,flood_step2_psi1,200.0,6.486,4.016,10.374,infeasible_p50=8.246;drip_step2_p50=11.126
+b_2d_psi1_contour,flood_step2_psi1,250.0,6.298,3.89,10.082,infeasible_p50=7.887;drip_step2_p50=10.925
+b_2d_psi1_contour,flood_step2_psi1,300.0,6.096,3.747,9.799,infeasible_p50=7.533;drip_step2_p50=10.751
+b_2d_psi1_contour,flood_step2_psi1,350.0,5.901,3.589,9.522,infeasible_p50=7.201;drip_step2_p50=10.564
+b_2d_psi1_contour,flood_step2_psi1,400.0,5.702,3.452,9.234,infeasible_p50=6.886;drip_step2_p50=10.374
+b_2d_psi1_contour,flood_step2_psi1,450.0,5.509,3.271,8.984,infeasible_p50=6.578;drip_step2_p50=10.186
+b_2d_psi1_contour,flood_step2_psi1,500.0,5.317,3.091,8.764,infeasible_p50=6.278;drip_step2_p50=10.008
+b_2d_psi1_contour,flood_step2_psi1,550.0,5.143,2.891,8.55,infeasible_p50=5.995;drip_step2_p50=9.811
+b_2d_psi1_contour,flood_step2_psi1,600.0,4.961,2.682,8.323,infeasible_p50=5.755;drip_step2_p50=9.628
+b_2d_psi1_contour,flood_step2_psi1,650.0,4.786,2.463,8.09,infeasible_p50=5.544;drip_step2_p50=9.443
+b_2d_psi1_contour,flood_step2_psi1,700.0,4.619,2.206,7.871,infeasible_p50=5.363;drip_step2_p50=9.263
+b_2d_psi1_contour,flood_step2_psi1,750.0,4.439,1.908,7.647,infeasible_p50=5.212;drip_step2_p50=9.076
+b_2d_psi1_contour,flood_step2_psi1,800.0,4.27,1.589,7.436,infeasible_p50=5.087;drip_step2_p50=8.888
+b_2d_psi1_contour,flood_step2_psi1,850.0,4.1,1.283,7.229,infeasible_p50=4.962;drip_step2_p50=8.725
+b_2d_psi1_contour,flood_step2_psi1,900.0,3.931,0.94,7.021,infeasible_p50=4.858;drip_step2_p50=8.549
+b_2d_psi1_contour,flood_step2_psi1,950.0,3.772,0.637,6.846,infeasible_p50=4.763;drip_step2_p50=8.368
+b_2d_psi1_contour,flood_step2_psi1,1000.0,3.613,0.301,6.65,infeasible_p50=4.691;drip_step2_p50=8.195
+b_2d_psi1_contour,flood_step2_psi1,1050.0,3.456,0.2,6.464,infeasible_p50=4.626;drip_step2_p50=8.027
+b_2d_psi1_contour,flood_step2_psi1,1100.0,3.311,0.2,6.28,infeasible_p50=4.560;drip_step2_p50=7.864
+b_2d_psi1_contour,flood_step2_psi1,1150.0,3.148,0.2,6.123,infeasible_p50=4.503;drip_step2_p50=7.695
+b_2d_psi1_contour,flood_step2_psi1,1200.0,2.983,0.2,5.963,infeasible_p50=4.447;drip_step2_p50=7.517
+b_design_scenarios_no_observations,Archetype_I_300td,6.21,520.0,0.683,50.0,design scenarios (no observations)
+b_design_scenarios_no_observations,Archetype_II_200td,5.541,480.0,0.602,50.0,design scenarios (no observations)
+b_design_scenarios_no_observations,Archetype_III_300td,9.457,640.0,1.123,50.0,design scenarios (no observations)
+c_sobol_8d_boundary,alpha_tds_ec,0.31008,0.33626,0.02379,0.01688,max_delta=0.00224
+c_sobol_8d_boundary,gamma_ft,0.22955,0.24191,0.01993,0.01182,max_delta=0.00224
+c_sobol_8d_boundary,ece_thr_ds_m,0.14145,0.15139,0.01592,0.00832,max_delta=0.00224
+c_sobol_8d_boundary,n_crop_uptake,0.10118,0.10761,0.01393,0.00569,max_delta=0.00224
+c_sobol_8d_boundary,eta_leach,0.09385,0.10176,0.0134,0.00551,max_delta=0.00224
+c_sobol_8d_boundary,r_blend,0.05806,0.09197,0.01243,0.00648,max_delta=0.00224
+c_sobol_8d_boundary,tds_fw_mg_l,0.016,0.01911,0.00608,0.0011,max_delta=0.00224
+c_sobol_8d_boundary,q_fw_max,-0.00013,0.00015,0.00053,5e-05,max_delta=0.00224
+d_srb_blending_pm50_scan,cfw_0.5_csrb_0.5_eta_0.5,0.6,6.5,1.4,0.19,infeasible_cap=pm50_scan
+d_srb_blending_pm50_scan,cfw_0.5_csrb_0.5_eta_1.0,0.6,6.5,1.4,0.38,infeasible_cap=pm50_scan
+d_srb_blending_pm50_scan,cfw_0.5_csrb_0.5_eta_1.5,0.6,6.5,1.4,0.57,infeasible_cap=pm50_scan
+d_srb_blending_pm50_scan,cfw_0.5_csrb_1.0_eta_0.5,0.6,6.5,2.8,0.19,infeasible_cap=pm50_scan
+d_srb_blending_pm50_scan,cfw_0.5_csrb_1.0_eta_1.0,0.6,6.5,2.8,0.38,infeasible_cap=pm50_scan
+d_srb_blending_pm50_scan,cfw_0.5_csrb_1.0_eta_1.5,0.6,6.5,2.8,0.57,infeasible_cap=pm50_scan
+d_srb_blending_pm50_scan,cfw_0.5_csrb_1.5_eta_0.5,0.6,6.5,4.2,0.19,infeasible_cap=pm50_scan
+d_srb_blending_pm50_scan,cfw_0.5_csrb_1.5_eta_1.0,0.6,6.5,4.2,0.38,infeasible_cap=pm50_scan
+d_srb_blending_pm50_scan,cfw_0.5_csrb_1.5_eta_1.5,0.6,6.5,4.2,0.57,infeasible_cap=pm50_scan
+d_srb_blending_pm50_scan,cfw_1.0_csrb_0.5_eta_0.5,1.2,6.5,1.4,0.19,infeasible_cap=pm50_scan
+d_srb_blending_pm50_scan,cfw_1.0_csrb_0.5_eta_1.0,1.2,6.5,1.4,0.38,infeasible_cap=pm50_scan
+d_srb_blending_pm50_scan,cfw_1.0_csrb_0.5_eta_1.5,1.2,6.0,1.4,0.57,infeasible_cap=pm50_scan
+d_srb_blending_pm50_scan,cfw_1.0_csrb_1.0_eta_0.5,1.2,6.5,2.8,0.19,infeasible_cap=pm50_scan
+d_srb_blending_pm50_scan,cfw_1.0_csrb_1.0_eta_1.0,1.2,6.5,2.8,0.38,infeasible_cap=pm50_scan
+d_srb_blending_pm50_scan,cfw_1.0_csrb_1.0_eta_1.5,1.2,6.5,2.8,0.57,infeasible_cap=pm50_scan
+d_srb_blending_pm50_scan,cfw_1.0_csrb_1.5_eta_0.5,1.2,6.5,4.2,0.19,infeasible_cap=pm50_scan
+d_srb_blending_pm50_scan,cfw_1.0_csrb_1.5_eta_1.0,1.2,6.5,4.2,0.38,infeasible_cap=pm50_scan
+d_srb_blending_pm50_scan,cfw_1.0_csrb_1.5_eta_1.5,1.2,6.5,4.2,0.57,infeasible_cap=pm50_scan
+d_srb_blending_pm50_scan,cfw_1.5_csrb_0.5_eta_0.5,1.8,5.5,1.4,0.19,infeasible_cap=pm50_scan
+d_srb_blending_pm50_scan,cfw_1.5_csrb_0.5_eta_1.0,1.8,5.0,1.4,0.38,infeasible_cap=pm50_scan
+d_srb_blending_pm50_scan,cfw_1.5_csrb_0.5_eta_1.5,1.8,5.0,1.4,0.57,infeasible_cap=pm50_scan
+d_srb_blending_pm50_scan,cfw_1.5_csrb_1.0_eta_0.5,1.8,6.5,2.8,0.19,infeasible_cap=pm50_scan
+d_srb_blending_pm50_scan,cfw_1.5_csrb_1.0_eta_1.0,1.8,6.5,2.8,0.38,infeasible_cap=pm50_scan
+d_srb_blending_pm50_scan,cfw_1.5_csrb_1.0_eta_1.5,1.8,6.5,2.8,0.57,infeasible_cap=pm50_scan
+d_srb_blending_pm50_scan,cfw_1.5_csrb_1.5_eta_0.5,1.8,6.5,4.2,0.19,infeasible_cap=pm50_scan
+d_srb_blending_pm50_scan,cfw_1.5_csrb_1.5_eta_1.0,1.8,6.5,4.2,0.38,infeasible_cap=pm50_scan
+d_srb_blending_pm50_scan,cfw_1.5_csrb_1.5_eta_1.5,1.8,6.5,4.2,0.57,infeasible_cap=pm50_scan

@@ -1,0 +1,320 @@
+{
+  "benchmark_version": "paper_est_v3.synthetic_error_injection_v1.1",
+  "seed": 20261214,
+  "clean_gold_profile": {
+    "clean_gold_count": 56,
+    "unit_distribution": {
+      "U1": 8,
+      "U2": 8,
+      "U3": 8,
+      "U4": 8,
+      "U5": 8,
+      "U6": 8,
+      "U7": 8
+    },
+    "language_distribution": {
+      "en": 34,
+      "zh": 22
+    },
+    "cold_region_count": 49,
+    "warm_region_count": 7,
+    "serial_linked_records": 8,
+    "applicable_rule_coverage_on_clean_gold": {
+      "A1": 56,
+      "A2": 24,
+      "A3": 8,
+      "A4": 8,
+      "A5": 8,
+      "A6": 40,
+      "A7": 14,
+      "B1": 48,
+      "B2": 24,
+      "B3": 8,
+      "B4": 46,
+      "B5": 56,
+      "B6": 2,
+      "B7": 8,
+      "C1": 56,
+      "C2": 10,
+      "C3": 56,
+      "C4": 56,
+      "C5": 8,
+      "D1": 56,
+      "D2": 56
+    }
+  },
+  "clean_gold_count": 56,
+  "clean_gold_false_positives": 0,
+  "clean_gold_fpr_pct": 0.0,
+  "total_injected": 120,
+  "total_detected": 120,
+  "total_flagged": 70,
+  "total_fixable": 50,
+  "total_fixable_repaired_pass": 50,
+  "overall_recall_pct": 100.0,
+  "overall_precision_pct": 100.0,
+  "overall_f1_pct": 100.0,
+  "youden_j": 1.0,
+  "triggered_rules_overall": {
+    "A1": 18,
+    "A2": 6,
+    "A5": 12,
+    "A6": 6,
+    "A7": 6,
+    "B1": 24,
+    "B4": 18,
+    "B7": 12,
+    "C1": 8,
+    "C4": 18
+  },
+  "categories": {
+    "cat1_np_ion_element_confusion": {
+      "label": "Category 1: N/P Ion-Mass vs Element-Mass Confusion",
+      "target_rules": [
+        "A1",
+        "A2"
+      ],
+      "injected_count": 24,
+      "detected_count": 24,
+      "flagged_count": 6,
+      "fixable_count": 18,
+      "fixable_repaired_pass_count": 18,
+      "target_rule_hit_count": 24,
+      "recall_pct": 100.0,
+      "precision_pct": 100.0,
+      "f1_pct": 100.0,
+      "triggered_rules": {
+        "A1": 18,
+        "A2": 6
+      },
+      "subtype_counts": {
+        "en_no2_x3_29": 6,
+        "en_no3_x4_43": 6,
+        "en_po4_x3_06": 6,
+        "zh_undeclared_n_ion": 6
+      },
+      "missed_case_ids": []
+    },
+    "cat2_unit_magnitude_and_ec_shift": {
+      "label": "Category 2: Order-of-Magnitude (x1000 / /1000) & EC Unit Mislabeling",
+      "target_rules": [
+        "C4",
+        "B5",
+        "A7"
+      ],
+      "injected_count": 24,
+      "detected_count": 24,
+      "flagged_count": 0,
+      "fixable_count": 24,
+      "fixable_repaired_pass_count": 24,
+      "target_rule_hit_count": 24,
+      "recall_pct": 100.0,
+      "precision_pct": 100.0,
+      "f1_pct": 100.0,
+      "triggered_rules": {
+        "A7": 6,
+        "C4": 18
+      },
+      "subtype_counts": {
+        "cod_g_l_as_mg_l": 6,
+        "ec_ms_m_as_ms_cm": 6,
+        "ec_us_cm_as_ms_cm": 6,
+        "mass_load_x1000_shift": 6
+      },
+      "missed_case_ids": []
+    },
+    "cat3_removal_concentration_mismatch": {
+      "label": "Category 3: Reported Removal vs Influent/Effluent Concentration Mismatch",
+      "target_rules": [
+        "B1",
+        "C1"
+      ],
+      "injected_count": 24,
+      "detected_count": 24,
+      "flagged_count": 16,
+      "fixable_count": 8,
+      "fixable_repaired_pass_count": 8,
+      "target_rule_hit_count": 24,
+      "recall_pct": 100.0,
+      "precision_pct": 100.0,
+      "f1_pct": 100.0,
+      "triggered_rules": {
+        "B1": 24,
+        "C1": 8
+      },
+      "subtype_counts": {
+        "impossible_removal_gt_105": 8,
+        "residual_ratio_as_removal": 8,
+        "tampered_removal_15_30_pts": 8
+      },
+      "missed_case_ids": []
+    },
+    "cat4_salt_conservation_and_hierarchy_inversion": {
+      "label": "Category 4: Non-Desalination Spurious Salt Removal & Component Hierarchy Inversion",
+      "target_rules": [
+        "A6",
+        "B4"
+      ],
+      "injected_count": 24,
+      "detected_count": 24,
+      "flagged_count": 24,
+      "fixable_count": 0,
+      "fixable_repaired_pass_count": 0,
+      "target_rule_hit_count": 24,
+      "recall_pct": 100.0,
+      "precision_pct": 100.0,
+      "f1_pct": 100.0,
+      "triggered_rules": {
+        "A6": 6,
+        "B4": 18
+      },
+      "subtype_counts": {
+        "bod5_gt_cod": 6,
+        "mlvss_gt_mlss": 3,
+        "non_u4_spurious_salt_removal": 6,
+        "scod_gt_cod": 6,
+        "vs_gt_ts": 3
+      },
+      "missed_case_ids": []
+    },
+    "cat5_serial_mismatch_and_blending_violation": {
+      "label": "Category 5: Serial Effluent->Influent Mismatch & U6 Blending End-Member Violation",
+      "target_rules": [
+        "A5",
+        "B7"
+      ],
+      "injected_count": 24,
+      "detected_count": 24,
+      "flagged_count": 24,
+      "fixable_count": 0,
+      "fixable_repaired_pass_count": 0,
+      "target_rule_hit_count": 24,
+      "recall_pct": 100.0,
+      "precision_pct": 100.0,
+      "f1_pct": 100.0,
+      "triggered_rules": {
+        "A5": 12,
+        "B7": 12
+      },
+      "subtype_counts": {
+        "serial_boundary_45pct_mismatch": 12,
+        "u6_blended_outside_endmembers": 6,
+        "u6_mixing_ratio_gt30pct_error": 6
+      },
+      "missed_case_ids": []
+    }
+  },
+  "tolerance_sensitivity_scan": [
+    {
+      "tolerance_scale": 0.5,
+      "clean_gold_count": 56,
+      "clean_gold_false_positives": 4,
+      "clean_gold_fpr_pct": 7.1429,
+      "total_injected": 120,
+      "total_detected": 120,
+      "total_flagged": 74,
+      "total_fixable": 46,
+      "total_fixable_repaired_pass": 46,
+      "overall_recall_pct": 100.0,
+      "overall_precision_pct": 96.7742,
+      "overall_f1_pct": 98.3607,
+      "youden_j": 0.928571,
+      "category_recall_pct": {
+        "cat1_np_ion_element_confusion": 100.0,
+        "cat2_unit_magnitude_and_ec_shift": 100.0,
+        "cat3_removal_concentration_mismatch": 100.0,
+        "cat4_salt_conservation_and_hierarchy_inversion": 100.0,
+        "cat5_serial_mismatch_and_blending_violation": 100.0
+      }
+    },
+    {
+      "tolerance_scale": 0.75,
+      "clean_gold_count": 56,
+      "clean_gold_false_positives": 0,
+      "clean_gold_fpr_pct": 0.0,
+      "total_injected": 120,
+      "total_detected": 120,
+      "total_flagged": 70,
+      "total_fixable": 50,
+      "total_fixable_repaired_pass": 50,
+      "overall_recall_pct": 100.0,
+      "overall_precision_pct": 100.0,
+      "overall_f1_pct": 100.0,
+      "youden_j": 1.0,
+      "category_recall_pct": {
+        "cat1_np_ion_element_confusion": 100.0,
+        "cat2_unit_magnitude_and_ec_shift": 100.0,
+        "cat3_removal_concentration_mismatch": 100.0,
+        "cat4_salt_conservation_and_hierarchy_inversion": 100.0,
+        "cat5_serial_mismatch_and_blending_violation": 100.0
+      }
+    },
+    {
+      "tolerance_scale": 1.0,
+      "clean_gold_count": 56,
+      "clean_gold_false_positives": 0,
+      "clean_gold_fpr_pct": 0.0,
+      "total_injected": 120,
+      "total_detected": 120,
+      "total_flagged": 70,
+      "total_fixable": 50,
+      "total_fixable_repaired_pass": 50,
+      "overall_recall_pct": 100.0,
+      "overall_precision_pct": 100.0,
+      "overall_f1_pct": 100.0,
+      "youden_j": 1.0,
+      "category_recall_pct": {
+        "cat1_np_ion_element_confusion": 100.0,
+        "cat2_unit_magnitude_and_ec_shift": 100.0,
+        "cat3_removal_concentration_mismatch": 100.0,
+        "cat4_salt_conservation_and_hierarchy_inversion": 100.0,
+        "cat5_serial_mismatch_and_blending_violation": 100.0
+      }
+    },
+    {
+      "tolerance_scale": 1.25,
+      "clean_gold_count": 56,
+      "clean_gold_false_positives": 0,
+      "clean_gold_fpr_pct": 0.0,
+      "total_injected": 120,
+      "total_detected": 120,
+      "total_flagged": 70,
+      "total_fixable": 50,
+      "total_fixable_repaired_pass": 50,
+      "overall_recall_pct": 100.0,
+      "overall_precision_pct": 100.0,
+      "overall_f1_pct": 100.0,
+      "youden_j": 1.0,
+      "category_recall_pct": {
+        "cat1_np_ion_element_confusion": 100.0,
+        "cat2_unit_magnitude_and_ec_shift": 100.0,
+        "cat3_removal_concentration_mismatch": 100.0,
+        "cat4_salt_conservation_and_hierarchy_inversion": 100.0,
+        "cat5_serial_mismatch_and_blending_violation": 100.0
+      }
+    },
+    {
+      "tolerance_scale": 1.5,
+      "clean_gold_count": 56,
+      "clean_gold_false_positives": 0,
+      "clean_gold_fpr_pct": 0.0,
+      "total_injected": 120,
+      "total_detected": 120,
+      "total_flagged": 70,
+      "total_fixable": 50,
+      "total_fixable_repaired_pass": 50,
+      "overall_recall_pct": 100.0,
+      "overall_precision_pct": 100.0,
+      "overall_f1_pct": 100.0,
+      "youden_j": 1.0,
+      "category_recall_pct": {
+        "cat1_np_ion_element_confusion": 100.0,
+        "cat2_unit_magnitude_and_ec_shift": 100.0,
+        "cat3_removal_concentration_mismatch": 100.0,
+        "cat4_salt_conservation_and_hierarchy_inversion": 100.0,
+        "cat5_serial_mismatch_and_blending_violation": 100.0
+      }
+    }
+  ],
+  "gate3_assertions_passed": true
+}

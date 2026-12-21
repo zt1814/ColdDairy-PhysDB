@@ -1,0 +1,293 @@
+# Centralized physical-chemistry constants, tolerances, semantic intervals,
+# IPCC GWP100 factors, and P1-P99 dairy wastewater distribution bounds (v1.1).
+# Tunable tolerances support ROC Youden calibration and +/-50% sensitivity scans.
+
+version: "v1.1"
+
+stp:
+  temp_c: 0.0
+  temp_k: 273.15
+  pressure_kpa: 101.325
+
+molar_masses:
+  N: 14.0
+  P: 31.0
+  NH4: 18.0
+  NO3: 62.0
+  NO2: 46.0
+  PO4: 95.0
+  ion_to_element_factors:
+    NH4_N: 0.7777777777777778   # 14.0 / 18.0
+    NO3_N: 0.22580645161290322  # 14.0 / 62.0
+    NO2_N: 0.30434782608695654  # 14.0 / 46.0
+    PO4_P: 0.3263157894736842   # 31.0 / 95.0
+  element_to_ion_factors:
+    NH4_N: 1.2857142857142858   # 18.0 / 14.0
+    NO3_N: 4.428571428571429    # 62.0 / 14.0
+    NO2_N: 3.2857142857142856   # 46.0 / 14.0
+    PO4_P: 3.064516129032258    # 95.0 / 31.0
+
+ec_tds:
+  default_tds_per_ec_ms_cm: 640.0
+  valid_ratio_min: 500.0
+  valid_ratio_max: 900.0
+  unit_shift_windows:
+    div_1000: [0.5, 0.9]
+    div_10: [50.0, 90.0]
+    mul_1000: [500000.0, 900000.0]
+
+semantic_temperatures:
+  room_temp:
+    midpoint: 22.0
+    range: [18.0, 25.0]
+  room_temperature:
+    midpoint: 22.0
+    range: [18.0, 25.0]
+  室温:
+    midpoint: 22.0
+    range: [18.0, 25.0]
+  ambient:
+    midpoint: 20.0
+    range: [15.0, 25.0]
+  常温:
+    midpoint: 20.0
+    range: [15.0, 25.0]
+  winter:
+    midpoint: 4.0
+    range: [0.0, 10.0]
+  冬季:
+    midpoint: 4.0
+    range: [0.0, 10.0]
+  severe_winter:
+    midpoint: 1.0
+    range: [-5.0, 5.0]
+  严冬:
+    midpoint: 1.0
+    range: [-5.0, 5.0]
+  ice_cover:
+    midpoint: 2.0
+    range: [0.0, 4.0]
+  冰封期:
+    midpoint: 2.0
+    range: [0.0, 4.0]
+  psychrophilic:
+    midpoint: 12.0
+    range: [5.0, 20.0]
+  低温:
+    midpoint: 12.0
+    range: [5.0, 20.0]
+  mesophilic:
+    midpoint: 36.0
+    range: [32.0, 40.0]
+  中温:
+    midpoint: 36.0
+    range: [32.0, 40.0]
+  thermophilic:
+    midpoint: 53.0
+    range: [50.0, 57.0]
+  高温:
+    midpoint: 53.0
+    range: [50.0, 57.0]
+  summer:
+    midpoint: 26.0
+    range: [20.0, 32.0]
+  夏季:
+    midpoint: 26.0
+    range: [20.0, 32.0]
+
+gwp_100:
+  AR4:
+    CO2: 1.0
+    CH4: 25.0
+    N2O: 298.0
+  AR5:
+    CO2: 1.0
+    CH4: 28.0
+    N2O: 265.0
+  AR6:
+    CO2: 1.0
+    CH4: 27.2
+    N2O: 273.0
+
+rules:
+  A1:
+    violation_rel_tol: 0.10
+    fixable_upper_rel_tol: 0.05
+    fixable_closure_rel_tol: 0.05
+    no3_ion_per_n: 4.428571428571429
+    no2_ion_per_n: 3.2857142857142856
+  A2:
+    violation_rel_tol: 0.10
+    fixable_upper_rel_tol: 0.05
+    fixable_closure_rel_tol: 0.05
+    po4_ion_per_p: 3.064516129032258
+  A3:
+    theoretical_ch4_l_per_g_cod_stp: 0.35
+    max_ch4_l_per_g_cod: 0.40
+    max_ch4_l_per_g_vs: 0.65
+  A4:
+    max_ch4_plus_co2_pct: 102.0
+    min_ch4_pct: 35.0
+    max_ch4_pct: 85.0
+  A5:
+    cross_unit_rel_tol: 0.20
+    shared_metrics:
+      - "TDS"
+      - "EC"
+      - "Cl"
+      - "Na"
+      - "COD"
+      - "sCOD"
+      - "TN"
+      - "NH4_N"
+      - "TP"
+    flag_missing_upstream: false
+  A6:
+    max_non_desal_salt_removal_pct: 15.0
+  A7:
+    closure_rel_tol: 0.15
+    thousand_shift_rel_tol: 0.05
+  B1:
+    max_abs_pct_point_diff: 5.0
+    residual_match_abs_pct_point_tol: 2.0
+  B2:
+    hrt_rel_tol: 0.15
+  B3:
+    olr_rel_tol: 0.15
+  B4:
+    hierarchy_rel_tol: 0.05
+  B5:
+    tds_ec_min: 500.0
+    tds_ec_max: 900.0
+  B6:
+    cold_air_threshold_c: 5.0
+    frozen_air_threshold_c: -2.0
+  B7:
+    endmember_bound_rel_tol: 0.05
+    mixing_closure_rel_tol: 0.10
+  C1:
+    ph_min: 3.0
+    ph_max: 11.0
+    tn_over_cod_max_ratio: 1.02
+    max_ch4_pct_strict: 85.0
+    max_removal_pct: 100.0
+    min_organic_solids_removal_pct: -15.0
+    negative_removal_checked_metrics:
+      - "COD"
+      - "BOD5"
+      - "TS"
+      - "VS"
+    negative_removal_exempt_metrics:
+      - "NH4_N"
+      - "NO3_N"
+      - "NO2_N"
+      - "PO4_P"
+      - "TDS"
+      - "EC"
+  C2:
+    theta_min: 1.01
+    theta_max: 1.18
+    cold_temp_threshold_c: 10.0
+    warm_temp_threshold_c: 20.0
+    cold_over_warm_rel_tol: 0.05
+    min_delta_t_for_theta_c: 5.0
+    comparable_hrt_rel_tol: 0.15
+  C3:
+    # P1-P99 plausible empirical reference intervals for dairy wastewater & operations.
+    # Used strictly for non-blocking soft_flags ("C3:outlier_review:..."), never status="flag".
+    influent:
+      COD: [150.0, 120000.0]
+      sCOD: [50.0, 60000.0]
+      BOD5: [40.0, 50000.0]
+      TS: [300.0, 180000.0]
+      VS: [150.0, 140000.0]
+      SS: [50.0, 80000.0]
+      TN: [20.0, 6000.0]
+      NH4_N: [5.0, 4500.0]
+      NO3_N: [0.0, 500.0]
+      NO2_N: [0.0, 150.0]
+      TP: [2.0, 1500.0]
+      PO4_P: [0.5, 1000.0]
+      TDS: [200.0, 35000.0]
+      EC: [0.3, 45.0]
+      pH: [4.5, 9.5]
+      alkalinity: [100.0, 20000.0]
+      Cl: [10.0, 8000.0]
+      Na: [10.0, 6000.0]
+      SO4: [5.0, 5000.0]
+      Cu: [0.01, 150.0]
+      Zn: [0.01, 300.0]
+    effluent:
+      COD: [15.0, 60000.0]
+      sCOD: [10.0, 30000.0]
+      BOD5: [3.0, 20000.0]
+      TS: [100.0, 120000.0]
+      VS: [50.0, 85000.0]
+      SS: [5.0, 30000.0]
+      TN: [2.0, 5000.0]
+      NH4_N: [0.1, 4500.0]
+      NO3_N: [0.0, 1500.0]
+      NO2_N: [0.0, 500.0]
+      TP: [0.1, 1000.0]
+      PO4_P: [0.05, 800.0]
+      TDS: [150.0, 35000.0]
+      EC: [0.2, 45.0]
+      pH: [5.0, 9.5]
+      alkalinity: [50.0, 20000.0]
+      Cl: [10.0, 8000.0]
+      Na: [10.0, 6000.0]
+      SO4: [1.0, 4000.0]
+      Cu: [0.005, 80.0]
+      Zn: [0.005, 150.0]
+    operational:
+      water_temp_c: [-2.0, 65.0]
+      hrt_d: [0.05, 365.0]
+      olr: [0.05, 30.0]
+      flow_m3_d: [0.0001, 20000.0]
+      herd_size_heads: [10.0, 100000.0]
+  C4:
+    ec_div1000_threshold_ms_cm: 50.0
+    tds_mul1000_threshold_mg_l: 50.0
+    tds_div1000_threshold_mg_l: 50000.0
+    cod_g_l_mislabeled_min_mg_l: 0.5
+    cod_g_l_mislabeled_max_mg_l: 30.0
+    cod_shift_companion_tn_min_mg_l: 50.0
+    cod_shift_companion_nh4_min_mg_l: 30.0
+    cod_shift_companion_ts_min_mg_l: 1000.0
+    cod_shift_companion_vs_min_mg_l: 500.0
+    cod_shift_companion_subcod_min_mg_l: 100.0
+    raw_u1_cod_g_l_min_mg_l: 1.0
+    raw_u1_cod_g_l_max_mg_l: 25.0
+  C5:
+    mcf_min: 0.0
+    mcf_max: 1.0
+    ipcc_max_ch4_flux_g_m2_d: 40.0
+    ch4_flux_safety_multiplier: 1.5
+  D1:
+    check_all_reported: true
+    strict_missing_doc: false
+    rounding_rel_tol: 0.005
+  D2:
+    fingerprint_rel_tol: 0.005
+
+# Paths of tolerance parameters scaled when `tolerance_scale` != 1.0 (e.g. 0.5 .. 1.5 sensitivity scans)
+scalable_tolerance_paths:
+  - "rules.A1.violation_rel_tol"
+  - "rules.A1.fixable_upper_rel_tol"
+  - "rules.A1.fixable_closure_rel_tol"
+  - "rules.A2.violation_rel_tol"
+  - "rules.A2.fixable_upper_rel_tol"
+  - "rules.A2.fixable_closure_rel_tol"
+  - "rules.A5.cross_unit_rel_tol"
+  - "rules.A6.max_non_desal_salt_removal_pct"
+  - "rules.A7.closure_rel_tol"
+  - "rules.A7.thousand_shift_rel_tol"
+  - "rules.B1.max_abs_pct_point_diff"
+  - "rules.B1.residual_match_abs_pct_point_tol"
+  - "rules.B2.hrt_rel_tol"
+  - "rules.B3.olr_rel_tol"
+  - "rules.B4.hierarchy_rel_tol"
+  - "rules.B7.endmember_bound_rel_tol"
+  - "rules.B7.mixing_closure_rel_tol"
+  - "rules.C2.cold_over_warm_rel_tol"
+  - "rules.D2.fingerprint_rel_tol"

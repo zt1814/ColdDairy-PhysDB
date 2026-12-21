@@ -1,0 +1,24 @@
+target_group,feature_name,expected_sign,physical_mechanism_rationale
+U1_methane_yield_or_rate,water_temp_c,+,Arrhenius microbial hydrolysis and methanogenesis rate increase with temperature (psychrophilic to mesophilic/thermophilic)
+U1_methane_yield_or_rate,hrt_d,+,Longer hydraulic retention time increases volatile solids hydrolysis and methanogenic conversion completeness
+U1_methane_yield_or_rate,olr,-,Excessive organic loading rate causes VFA accumulation and kinetic/free-acid inhibition of acetoclastic methanogens
+U1_methane_yield_or_rate,influent_VS_to_TS_ratio,+,Higher biodegradable organic fraction (VS/TS) increases specific methane yield potential
+U1_methane_yield_or_rate,influent_NH4_N,-,High total/free ammonia nitrogen inhibits methanogenic archaea
+U1_methane_yield_or_rate,influent_EC_or_TDS,-,High osmotic pressure and cation/salinity stress inhibit anaerobic digestion kinetics
+U1_methane_yield_or_rate,is_cold_region,-,Uncompensated cold-climate thermal losses suppress apparent digester performance
+U2_pond_ch4_flux_or_mcf,water_temp_c,+,Higher pond water/sediment temperature exponentially accelerates methanogenesis and ebullition (IPCC MCF temperature response)
+U2_pond_ch4_flux_or_mcf,air_temp_c,+,Higher ambient air temperature warms surface water and reduces ice-cover duration
+U2_pond_ch4_flux_or_mcf,storage_days,+,Longer anaerobic storage residence time increases cumulative organic degradation to CH4 up to substrate depletion
+U2_pond_ch4_flux_or_mcf,pond_depth_m,+,Deeper ponds establish stricter benthic anaerobic zones with higher IPCC MCF
+U2_pond_ch4_flux_or_mcf,ice_thickness_m,-,Thick winter ice cover physically traps gas and reflects near-freezing water column inhibition
+U3_nitrification_or_tn_removal,water_temp_c,+,Nitrifying (AOB/NOB) and denitrifying enzymatic kinetics obey positive Arrhenius temperature dependence
+U3_nitrification_or_tn_removal,do_mg_l,+,Dissolved oxygen is an essential electron-acceptor substrate in Monod kinetics for autotrophic nitrification
+U3_nitrification_or_tn_removal,hrt_d,+,Longer hydraulic contact time increases total nitrogen conversion efficiency
+U3_nitrification_or_tn_removal,srt_d,+,Longer sludge retention time prevents washout of slow-growing autotrophic nitrifiers at low temperatures
+U3_nitrification_or_tn_removal,cn_ratio,+,Adequate biodegradable COD/TN electron-donor ratio promotes heterotrophic denitrification completeness
+U3_nitrification_or_tn_removal,mlss,+,Higher active biomass concentration increases volumetric nitrogen conversion capacity
+U3_nitrification_or_tn_removal,influent_EC_or_TDS,-,Elevated salinity exerts osmotic inhibition on sensitive ammonia- and nitrite-oxidizing bacteria
+U4_desalination_tds_or_so4_removal,water_temp_c,+,Sulfate-reducing bacteria (SRB) metabolic electron-transfer rates increase with temperature
+U4_desalination_tds_or_so4_removal,cod_so4_ratio,+,Sufficient electron-donor COD/SO4 stoichiometric ratio (>=0.67 theoretical) drives complete sulfate reduction
+U4_desalination_tds_or_so4_removal,hrt_d,+,Longer hydraulic contact time enhances biological sulfate reduction and mineral sulfide precipitation
+U4_desalination_tds_or_so4_removal,acclimation_days,+,Extended halotolerant/psychrotolerant SRB acclimation improves desalination efficiency

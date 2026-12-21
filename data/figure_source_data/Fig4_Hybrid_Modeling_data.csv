@@ -1,0 +1,51 @@
+panel,group,model_or_feature,metric,value,ci_low,ci_high,extra
+d_splits_x_models_rmse,Split 1 Record-CV,M-mech,rmse_pct_ch4,8.947152925120687,7.320858261114388,10.617367525170192,r2=-0.0140
+d_splits_x_models_rmse,Split 2 Doc-grouped,M-mech,rmse_pct_ch4,9.00586014656502,7.344741206876614,10.69309709030255,r2=-0.0274
+d_splits_x_models_rmse,Split 3 2026 (20%),M-mech,rmse_pct_ch4,8.617898201430483,5.56419093392645,11.82768303581728,r2=-0.0081
+d_splits_x_models_rmse,Split 4* $<15\ ^\circ\mathrm{C}$,M-mech,rmse_pct_ch4,8.163003263009884,7.891576505582648,8.29538688284838,r2=-1.6479
+d_splits_x_models_rmse,Split 1 Record-CV,M-xgb,rmse_pct_ch4,6.941263918932477,5.8144124788838605,8.179696934209119,r2=0.3897
+d_splits_x_models_rmse,Split 2 Doc-grouped,M-xgb,rmse_pct_ch4,9.450284081396111,7.86734820889979,11.13932169820348,r2=-0.1312
+d_splits_x_models_rmse,Split 3 2026 (20%),M-xgb,rmse_pct_ch4,8.337812214626595,5.6891729473458055,10.692350090360208,r2=0.0563
+d_splits_x_models_rmse,Split 4* $<15\ ^\circ\mathrm{C}$,M-xgb,rmse_pct_ch4,9.859643868642435,8.238146172653314,12.486137390136719,r2=-2.8630
+d_splits_x_models_rmse,Split 1 Record-CV,M-rf,rmse_pct_ch4,8.37593923159499,7.052851649053767,9.796229548153056,r2=0.1113
+d_splits_x_models_rmse,Split 2 Doc-grouped,M-rf,rmse_pct_ch4,9.829291246528705,7.939220951209888,11.858896549995217,r2=-0.2238
+d_splits_x_models_rmse,Split 3 2026 (20%),M-rf,rmse_pct_ch4,8.664835492915913,6.203409627063736,11.051391178820747,r2=-0.0192
+d_splits_x_models_rmse,Split 4* $<15\ ^\circ\mathrm{C}$,M-rf,rmse_pct_ch4,8.042472957401607,7.759427447089948,8.180323939336255,r2=-1.5703
+d_splits_x_models_rmse,Split 1 Record-CV,M-mono,rmse_pct_ch4,7.2580595741771665,6.092677685213929,8.534061875475675,r2=0.3327
+d_splits_x_models_rmse,Split 2 Doc-grouped,M-mono,rmse_pct_ch4,9.661676274364659,7.961438237408573,11.424009537356286,r2=-0.1824
+d_splits_x_models_rmse,Split 3 2026 (20%),M-mono,rmse_pct_ch4,8.456494759622842,5.950927213299445,10.662037386616927,r2=0.0293
+d_splits_x_models_rmse,Split 4* $<15\ ^\circ\mathrm{C}$,M-mono,rmse_pct_ch4,8.163122567524828,7.984996729204339,8.508193969726562,r2=-1.6480
+d_splits_x_models_rmse,Split 1 Record-CV,M-gam_linear,rmse_pct_ch4,8.39178772756402,6.937948920553506,9.891262898419521,r2=0.1080
+d_splits_x_models_rmse,Split 2 Doc-grouped,M-gam_linear,rmse_pct_ch4,10.070044963626767,8.2146899947561,11.725496549832402,r2=-0.2845
+d_splits_x_models_rmse,Split 3 2026 (20%),M-gam_linear,rmse_pct_ch4,8.304412603381103,5.8999731263200585,10.479232595822188,r2=0.0639
+d_splits_x_models_rmse,Split 4* $<15\ ^\circ\mathrm{C}$,M-gam_linear,rmse_pct_ch4,6.6011668943903405,5.388117417579522,7.130722396684687,r2=-0.7316
+d_splits_x_models_rmse,Split 1 Record-CV,M-hyb,rmse_pct_ch4,7.398252230068977,6.237105882130197,8.643104743577904,r2=0.3067
+d_splits_x_models_rmse,Split 2 Doc-grouped,M-hyb,rmse_pct_ch4,9.40563670989915,7.682226239573391,11.308307323042442,r2=-0.1206
+d_splits_x_models_rmse,Split 3 2026 (20%),M-hyb,rmse_pct_ch4,8.441664368383854,5.757874909252608,10.84277746275871,r2=0.0327
+d_splits_x_models_rmse,Split 4* $<15\ ^\circ\mathrm{C}$,M-hyb,rmse_pct_ch4,9.248212547925926,8.429252981310265,10.6997053393534,r2=-2.3988
+e_cold_extrapolation,exploratory_lt15C_doc_isolated,M-gam_linear,rmse_pct_ch4,6.6011668943903405,5.388117417579522,7.130722396684687,strict_lt10C_test_n=0
+e_cold_extrapolation,exploratory_lt15C_doc_isolated,M-mech,rmse_pct_ch4,8.163003263009884,7.891576505582648,8.29538688284838,strict_lt10C_test_n=0
+e_cold_extrapolation,exploratory_lt15C_doc_isolated,M-mono,rmse_pct_ch4,8.163122567524828,7.984996729204339,8.508193969726562,strict_lt10C_test_n=0
+e_cold_extrapolation,exploratory_lt15C_doc_isolated,M-hyb,rmse_pct_ch4,9.248212547925926,8.429252981310265,10.6997053393534,strict_lt10C_test_n=0
+e_cold_extrapolation,exploratory_lt15C_doc_isolated,M-xgb,rmse_pct_ch4,9.859643868642435,8.238146172653314,12.486137390136719,strict_lt10C_test_n=0
+i_treeshap_sign_audit,M-mono,water_temp_c,spearman_rho_x_shap,0.7181292081799688,1.0,21.0,expected=+;empirical=+
+i_treeshap_sign_audit,M-mono,hrt_d,spearman_rho_x_shap,-0.11896071892723985,0.0,16.0,expected=+;empirical=-
+i_treeshap_sign_audit,M-mono,olr,spearman_rho_x_shap,-0.7943176316180475,1.0,16.0,expected=-;empirical=-
+i_treeshap_sign_audit,M-mono,influent_VS_to_TS_ratio,spearman_rho_x_shap,0.8113970725325252,1.0,32.0,expected=+;empirical=+
+i_treeshap_sign_audit,M-mono,influent_NH4_N,spearman_rho_x_shap,-0.9999999999999999,1.0,2.0,expected=-;empirical=-
+i_treeshap_sign_audit,M-mono,influent_EC_or_TDS,spearman_rho_x_shap,0.0,0.0,1.0,expected=-;empirical=0
+i_treeshap_sign_audit,M-mono,is_cold_region,spearman_rho_x_shap,-0.3879857675735749,1.0,150.0,expected=-;empirical=-
+i_treeshap_sign_audit,M-xgb,water_temp_c,spearman_rho_x_shap,0.8644395599498574,1.0,21.0,expected=+;empirical=+
+i_treeshap_sign_audit,M-xgb,hrt_d,spearman_rho_x_shap,-0.7742415148363443,0.0,16.0,expected=+;empirical=-
+i_treeshap_sign_audit,M-xgb,olr,spearman_rho_x_shap,-0.699798237340484,1.0,16.0,expected=-;empirical=-
+i_treeshap_sign_audit,M-xgb,influent_VS_to_TS_ratio,spearman_rho_x_shap,0.3559150672265737,1.0,32.0,expected=+;empirical=+
+i_treeshap_sign_audit,M-xgb,influent_NH4_N,spearman_rho_x_shap,0.0,0.0,2.0,expected=-;empirical=0
+i_treeshap_sign_audit,M-xgb,influent_EC_or_TDS,spearman_rho_x_shap,0.0,0.0,1.0,expected=-;empirical=0
+i_treeshap_sign_audit,M-xgb,is_cold_region,spearman_rho_x_shap,-0.414208434789757,1.0,150.0,expected=-;empirical=-
+i_treeshap_sign_audit,M-hyb,water_temp_c,spearman_rho_x_shap,0.48754738418708393,1.0,21.0,expected=+;empirical=+
+i_treeshap_sign_audit,M-hyb,hrt_d,spearman_rho_x_shap,-0.5088757396449703,0.0,16.0,expected=+;empirical=-
+i_treeshap_sign_audit,M-hyb,olr,spearman_rho_x_shap,-0.16428821530413137,1.0,16.0,expected=-;empirical=-
+i_treeshap_sign_audit,M-hyb,influent_VS_to_TS_ratio,spearman_rho_x_shap,0.38735178029255724,1.0,32.0,expected=+;empirical=+
+i_treeshap_sign_audit,M-hyb,influent_NH4_N,spearman_rho_x_shap,0.0,0.0,2.0,expected=-;empirical=0
+i_treeshap_sign_audit,M-hyb,influent_EC_or_TDS,spearman_rho_x_shap,0.0,0.0,1.0,expected=-;empirical=0
+i_treeshap_sign_audit,M-hyb,is_cold_region,spearman_rho_x_shap,0.0,0.0,150.0,expected=-;empirical=0

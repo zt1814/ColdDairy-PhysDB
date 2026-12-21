@@ -1,0 +1,85 @@
+panel,series,x_val,y_val,low_val,high_val,extra
+a_thermal_boundary,R_2.5_band_and_R1_R4.5_medians,-25.0,37.4,14.9,48.0,R1.0_p50_gL=42.30;R4.5_p50_gL=36.00
+a_thermal_boundary,R_2.5_band_and_R1_R4.5_medians,-24.0,37.4,14.9,48.0,R1.0_p50_gL=42.10;R4.5_p50_gL=36.00
+a_thermal_boundary,R_2.5_band_and_R1_R4.5_medians,-23.0,37.3,14.9,48.0,R1.0_p50_gL=42.00;R4.5_p50_gL=35.90
+a_thermal_boundary,R_2.5_band_and_R1_R4.5_medians,-22.0,37.2,14.9,48.0,R1.0_p50_gL=41.90;R4.5_p50_gL=35.90
+a_thermal_boundary,R_2.5_band_and_R1_R4.5_medians,-21.0,37.2,14.8,48.0,R1.0_p50_gL=41.70;R4.5_p50_gL=35.90
+a_thermal_boundary,R_2.5_band_and_R1_R4.5_medians,-20.0,37.1,14.8,48.0,R1.0_p50_gL=41.60;R4.5_p50_gL=35.80
+a_thermal_boundary,R_2.5_band_and_R1_R4.5_medians,-19.0,37.1,14.8,48.0,R1.0_p50_gL=41.50;R4.5_p50_gL=35.80
+a_thermal_boundary,R_2.5_band_and_R1_R4.5_medians,-18.0,37.0,14.8,48.0,R1.0_p50_gL=41.30;R4.5_p50_gL=35.80
+a_thermal_boundary,R_2.5_band_and_R1_R4.5_medians,-17.0,37.0,14.8,48.0,R1.0_p50_gL=41.20;R4.5_p50_gL=35.80
+a_thermal_boundary,R_2.5_band_and_R1_R4.5_medians,-16.0,36.9,14.7,48.0,R1.0_p50_gL=41.00;R4.5_p50_gL=35.70
+a_thermal_boundary,R_2.5_band_and_R1_R4.5_medians,-15.0,36.9,14.7,48.0,R1.0_p50_gL=40.90;R4.5_p50_gL=35.70
+a_thermal_boundary,R_2.5_band_and_R1_R4.5_medians,-14.0,36.8,14.7,48.0,R1.0_p50_gL=40.80;R4.5_p50_gL=35.70
+a_thermal_boundary,R_2.5_band_and_R1_R4.5_medians,-13.0,36.6,14.6,48.0,R1.0_p50_gL=40.40;R4.5_p50_gL=35.40
+a_thermal_boundary,R_2.5_band_and_R1_R4.5_medians,-12.0,36.3,14.5,48.0,R1.0_p50_gL=40.10;R4.5_p50_gL=35.20
+a_thermal_boundary,R_2.5_band_and_R1_R4.5_medians,-11.0,36.0,14.4,48.0,R1.0_p50_gL=39.70;R4.5_p50_gL=35.00
+a_thermal_boundary,R_2.5_band_and_R1_R4.5_medians,-10.0,35.8,14.3,48.0,R1.0_p50_gL=39.40;R4.5_p50_gL=34.70
+a_thermal_boundary,R_2.5_band_and_R1_R4.5_medians,-9.0,35.5,14.2,48.0,R1.0_p50_gL=39.00;R4.5_p50_gL=34.50
+a_thermal_boundary,R_2.5_band_and_R1_R4.5_medians,-8.0,35.2,14.1,48.0,R1.0_p50_gL=38.70;R4.5_p50_gL=34.20
+a_thermal_boundary,R_2.5_band_and_R1_R4.5_medians,-7.0,35.0,14.0,48.0,R1.0_p50_gL=38.30;R4.5_p50_gL=34.00
+a_thermal_boundary,R_2.5_band_and_R1_R4.5_medians,-6.0,34.7,13.9,48.0,R1.0_p50_gL=38.00;R4.5_p50_gL=33.80
+a_thermal_boundary,R_2.5_band_and_R1_R4.5_medians,-5.0,34.5,13.8,48.0,R1.0_p50_gL=37.60;R4.5_p50_gL=33.50
+a_thermal_boundary,R_2.5_band_and_R1_R4.5_medians,-4.0,34.2,13.7,48.0,R1.0_p50_gL=37.30;R4.5_p50_gL=33.30
+a_thermal_boundary,R_2.5_band_and_R1_R4.5_medians,-3.0,33.9,13.6,48.0,R1.0_p50_gL=36.90;R4.5_p50_gL=33.00
+a_thermal_boundary,R_2.5_band_and_R1_R4.5_medians,-2.0,33.7,13.5,48.0,R1.0_p50_gL=36.60;R4.5_p50_gL=32.80
+a_thermal_boundary,R_2.5_band_and_R1_R4.5_medians,-1.0,33.4,13.4,48.0,R1.0_p50_gL=36.30;R4.5_p50_gL=32.60
+a_thermal_boundary,R_2.5_band_and_R1_R4.5_medians,0.0,33.1,13.3,48.0,R1.0_p50_gL=35.90;R4.5_p50_gL=32.30
+a_thermal_boundary,R_2.5_band_and_R1_R4.5_medians,1.0,32.9,13.2,48.0,R1.0_p50_gL=35.60;R4.5_p50_gL=32.10
+a_thermal_boundary,R_2.5_band_and_R1_R4.5_medians,2.0,32.6,13.1,48.0,R1.0_p50_gL=35.20;R4.5_p50_gL=31.80
+a_thermal_boundary,R_2.5_band_and_R1_R4.5_medians,3.0,32.4,13.0,48.0,R1.0_p50_gL=34.90;R4.5_p50_gL=31.60
+a_thermal_boundary,R_2.5_band_and_R1_R4.5_medians,4.0,32.1,12.9,48.0,R1.0_p50_gL=34.50;R4.5_p50_gL=31.40
+a_thermal_boundary,R_2.5_band_and_R1_R4.5_medians,5.0,31.8,12.8,48.0,R1.0_p50_gL=34.20;R4.5_p50_gL=31.10
+a_design_scenarios_no_observations,Archetype_I_300td,-16.5,28.0,0.062,1.905,design scenarios (no observations)
+a_design_scenarios_no_observations,Archetype_II_200td,-17.5,32.5,0.074,2.263,design scenarios (no observations)
+a_design_scenarios_no_observations,Archetype_III_300td,-18.0,19.5,0.043,1.324,design scenarios (no observations)
+b_ar6_ghg_distributions,Pathway A (open pond),28.0125,24.7043,20.6,36.7655,p75=31.580;M=10000_AR6
+b_ar6_ghg_distributions,Pond $\mathrm{CH_4}$ share (A),23.7391,20.5167,16.6354,32.2115,p75=27.222;M=10000_AR6
+b_ar6_ghg_distributions,Pathway B (gross),9.9531,8.1009,6.1857,15.685,p75=12.633;M=10000_AR6
+b_ar6_ghg_distributions,Pathway B (net),8.1743,4.6903,-0.6359,14.7257,p75=11.623;M=10000_AR6
+b_ar6_ghg_distributions,Net abatement (−70.4%),19.8225,15.2209,9.8119,33.1554,p75=24.982;M=10000_AR6
+c_external_literature_validation_only,u1_specific_methane_yield_L_CH4_g_VS,0.207,0.15818,0.01491,0.45724,doc_id=doc_02b679e86653b3e6;scale=full_scale;in_pi90=True
+c_external_literature_validation_only,u1_specific_methane_yield_L_CH4_g_VS,0.125,0.15818,0.01491,0.45724,doc_id=doc_02b679e86653b3e6;scale=full_scale;in_pi90=True
+c_external_literature_validation_only,u1_specific_methane_yield_L_CH4_g_VS,0.04505,0.17329,0.01491,0.45724,doc_id=doc_04a28b0e4e086acc;scale=lab;in_pi90=True
+c_external_literature_validation_only,u1_specific_methane_yield_L_CH4_g_VS,0.239,0.1527,0.01491,0.45724,doc_id=doc_0748fe8a81c48ab5;scale=lab;in_pi90=True
+c_external_literature_validation_only,u1_specific_methane_yield_L_CH4_g_VS,0.109,0.1527,0.01491,0.45724,doc_id=doc_0748fe8a81c48ab5;scale=lab;in_pi90=True
+c_external_literature_validation_only,u1_specific_methane_yield_L_CH4_g_VS,0.46,0.1435,0.01491,0.36924,doc_id=doc_250932a81e703536;scale=lab;in_pi90=False
+c_external_literature_validation_only,u1_specific_methane_yield_L_CH4_g_VS,0.49,0.1435,0.01491,0.36924,doc_id=doc_250932a81e703536;scale=lab;in_pi90=False
+c_external_literature_validation_only,u1_specific_methane_yield_L_CH4_g_VS,0.16,0.1435,0.01491,0.36924,doc_id=doc_250932a81e703536;scale=lab;in_pi90=True
+c_external_literature_validation_only,u1_specific_methane_yield_L_CH4_g_VS,0.07,0.17204,0.01491,0.45724,doc_id=doc_29f6a7a20bed8769;scale=lab;in_pi90=True
+c_external_literature_validation_only,u1_specific_methane_yield_L_CH4_g_VS,0.07,0.16136,0.01491,0.45724,doc_id=doc_5db59bb6ae43d19e;scale=pilot;in_pi90=True
+c_external_literature_validation_only,u1_specific_methane_yield_L_CH4_g_VS,0.07,0.16136,0.01491,0.45724,doc_id=doc_5db59bb6ae43d19e;scale=pilot;in_pi90=True
+c_external_literature_validation_only,u1_specific_methane_yield_L_CH4_g_VS,0.1873,0.1478,0.01491,0.45724,doc_id=doc_7231846ab8fe1f61;scale=lab;in_pi90=True
+c_external_literature_validation_only,u1_specific_methane_yield_L_CH4_g_VS,0.1636,0.13832,0.01491,0.45512,doc_id=doc_7231846ab8fe1f61;scale=lab;in_pi90=True
+c_external_literature_validation_only,u1_specific_methane_yield_L_CH4_g_VS,0.14861,0.15918,0.01491,0.45724,doc_id=doc_746fd43d51fd5c37;scale=unknown;in_pi90=True
+c_external_literature_validation_only,u1_specific_methane_yield_L_CH4_g_VS,0.1849,0.15866,0.01491,0.45724,doc_id=doc_8c39e0b970be1116;scale=lab;in_pi90=True
+c_external_literature_validation_only,u1_specific_methane_yield_L_CH4_g_VS,0.1899,0.14868,0.01491,0.45724,doc_id=doc_8c39e0b970be1116;scale=lab;in_pi90=True
+c_external_literature_validation_only,u1_specific_methane_yield_L_CH4_g_VS,0.222,0.13931,0.01491,0.4559,doc_id=doc_8c39e0b970be1116;scale=lab;in_pi90=True
+c_external_literature_validation_only,u1_specific_methane_yield_L_CH4_g_VS,0.05,0.16748,0.01491,0.45724,doc_id=doc_8fb9d68ddf545f2a;scale=lab;in_pi90=True
+c_external_literature_validation_only,u1_specific_methane_yield_L_CH4_g_VS,0.04,0.16748,0.01491,0.45724,doc_id=doc_8fb9d68ddf545f2a;scale=lab;in_pi90=True
+c_external_literature_validation_only,u1_specific_methane_yield_L_CH4_g_VS,0.10719,0.21659,0.01491,0.45724,doc_id=doc_cee1a90229568bf3;scale=lab;in_pi90=True
+c_external_literature_validation_only,u1_specific_methane_yield_L_CH4_g_VS,0.09775,0.21659,0.01491,0.45724,doc_id=doc_cee1a90229568bf3;scale=lab;in_pi90=True
+c_external_literature_validation_only,u1_specific_methane_yield_L_CH4_g_VS,0.06392,0.21659,0.01491,0.45724,doc_id=doc_cee1a90229568bf3;scale=lab;in_pi90=True
+c_external_literature_validation_only,u1_specific_methane_yield_L_CH4_g_VS,0.04208,0.21659,0.01491,0.45724,doc_id=doc_cee1a90229568bf3;scale=lab;in_pi90=True
+c_external_literature_validation_only,u1_specific_methane_yield_L_CH4_g_VS,0.10668,0.16398,0.01491,0.45724,doc_id=doc_f247142c3d240437;scale=full_scale;in_pi90=True
+c_external_literature_validation_only,u1_specific_methane_yield_L_CH4_g_VS,0.16857,0.16398,0.01491,0.45724,doc_id=doc_f247142c3d240437;scale=full_scale;in_pi90=True
+c_external_literature_validation_only,u1_specific_methane_yield_L_CH4_g_VS,0.05779,0.16398,0.01491,0.45724,doc_id=doc_f247142c3d240437;scale=full_scale;in_pi90=True
+c_external_literature_validation_only,u1_specific_methane_yield_L_CH4_g_VS,0.17291,0.16398,0.01491,0.45724,doc_id=doc_f247142c3d240437;scale=full_scale;in_pi90=True
+c_external_literature_validation_only,u1_specific_methane_yield_L_CH4_g_VS,0.24,0.18894,0.01491,0.45724,doc_id=doc_f4e0218ece851ba2;scale=lab;in_pi90=True
+c_external_literature_validation_only,u1_specific_methane_yield_L_CH4_g_VS,0.24,0.18894,0.01491,0.45724,doc_id=doc_f4e0218ece851ba2;scale=lab;in_pi90=True
+c_external_literature_validation_only,u2_full_scale_pond_mcf_dimensionless,0.26,0.2571,0.1371,0.3771,doc_id=doc_5e35ea0d5127de2a;scale=full_scale;in_pi90=True
+c_external_literature_validation_only,u2_full_scale_pond_mcf_dimensionless,0.4,0.4329,0.3129,0.5529,doc_id=doc_5e35ea0d5127de2a;scale=full_scale;in_pi90=True
+c_external_literature_validation_only,u2_full_scale_pond_mcf_dimensionless,0.29,0.2571,0.1371,0.3771,doc_id=doc_5e35ea0d5127de2a;scale=full_scale;in_pi90=True
+c_external_literature_validation_only,u2_full_scale_pond_mcf_dimensionless,0.5,0.4329,0.3129,0.5529,doc_id=doc_5e35ea0d5127de2a;scale=full_scale;in_pi90=True
+c_external_literature_validation_only,u2_full_scale_pond_mcf_dimensionless,0.26,0.2571,0.1371,0.3771,doc_id=doc_5e35ea0d5127de2a;scale=full_scale;in_pi90=True
+c_external_literature_validation_only,u2_full_scale_pond_mcf_dimensionless,0.4,0.4329,0.3129,0.5529,doc_id=doc_5e35ea0d5127de2a;scale=full_scale;in_pi90=True
+c_external_literature_validation_only,u3_biological_nutrient_cod_removal_pct,92.5,84.132,68.924,99.341,doc_id=doc_1de6f47043b0b749;scale=lab;in_pi90=True
+c_external_literature_validation_only,u3_biological_nutrient_cod_removal_pct,89.9,86.017,74.017,98.017,doc_id=doc_1de6f47043b0b749;scale=lab;in_pi90=True
+c_external_literature_validation_only,u3_biological_nutrient_cod_removal_pct,89.9,83.859,71.859,95.859,doc_id=doc_1de6f47043b0b749;scale=lab;in_pi90=True
+c_external_literature_validation_only,u3_biological_nutrient_cod_removal_pct,84.1,84.132,68.924,99.341,doc_id=doc_1de6f47043b0b749;scale=lab;in_pi90=True
+c_external_literature_validation_only,u3_biological_nutrient_cod_removal_pct,77.7,86.017,74.017,98.017,doc_id=doc_1de6f47043b0b749;scale=lab;in_pi90=True
+c_external_literature_validation_only,u3_biological_nutrient_cod_removal_pct,77.7,83.859,71.859,95.859,doc_id=doc_1de6f47043b0b749;scale=lab;in_pi90=True
+c_external_literature_validation_only,u3_biological_nutrient_cod_removal_pct,93.0,88.161,72.796,100.0,doc_id=doc_64913c1274bd00f7;scale=pilot;in_pi90=True
+c_external_literature_validation_only,u3_biological_nutrient_cod_removal_pct,87.2,86.845,74.845,98.845,doc_id=doc_64913c1274bd00f7;scale=pilot;in_pi90=True
+c_external_literature_validation_only,u3_biological_nutrient_cod_removal_pct,93.0,88.161,72.796,100.0,doc_id=doc_64913c1274bd00f7;scale=pilot;in_pi90=True
+c_external_literature_validation_only,u3_biological_nutrient_cod_removal_pct,87.2,86.845,74.845,98.845,doc_id=doc_64913c1274bd00f7;scale=pilot;in_pi90=True

@@ -1,0 +1,60 @@
+panel,group,subgroup,metric,value,secondary_value,extra
+a_feature_summary_table,Country / region,Common,clean_over_full_count,736,1300,–
+a_feature_summary_table,Water temperature,Common,clean_over_full_count,187,536,°C
+a_feature_summary_table,Flow rate,Common,clean_over_full_count,183,596,$\mathrm{m^3\ d^{-1}}$
+a_feature_summary_table,Retention time (HRT),Common,clean_over_full_count,84,398,d
+a_feature_summary_table,Influent COD,WQ panel,clean_over_full_count,36,70,$\mathrm{mg\ L^{-1}}$
+a_feature_summary_table,Influent TS,WQ panel,clean_over_full_count,280,823,$\mathrm{mg\ L^{-1}}$
+a_feature_summary_table,Influent pH,WQ panel,clean_over_full_count,485,840,–
+a_feature_summary_table,Influent TN,WQ panel,clean_over_full_count,86,245,$\mathrm{mg\ L^{-1}}$
+a_feature_summary_table,Influent $\mathrm{NH_4^+\text{-}N}$,WQ panel,clean_over_full_count,102,251,$\mathrm{mg\ L^{-1}}$
+a_feature_summary_table,Salinity (TDS / EC),WQ / U6,clean_over_full_count,17,119,$\mathrm{mg\ L^{-1}}$
+a_feature_summary_table,Biogas $\mathrm{CH_4}$ / yield,Unit U1,clean_over_full_count,169,471,% / STP
+a_feature_summary_table,Reported removal,Common,clean_over_full_count,416,941,%
+b_unit_scale,U1,U1 Anaerobic,record_counts,528,1081,clean_en=496;clean_zh=32;flag=553
+b_unit_scale,U2,U2 Storage pond,record_counts,255,429,clean_en=219;clean_zh=36;flag=174
+b_unit_scale,U3,U3 Bio-N/P,record_counts,451,714,clean_en=404;clean_zh=47;flag=263
+b_unit_scale,U4,U4 Bio-desal.,record_counts,34,63,clean_en=31;clean_zh=3;flag=29
+b_unit_scale,U5,U5 Solid bio-dry,record_counts,119,179,clean_en=80;clean_zh=39;flag=60
+b_unit_scale,U6,U6 Land appl.,record_counts,153,200,clean_en=106;clean_zh=47;flag=47
+b_unit_scale,U7,U7 GHG / LCA,record_counts,150,185,clean_en=122;clean_zh=28;flag=35
+c_joint_temp_salinity,en,U3,temp_c_vs_tds_mg_l,22.0,1830.0,doc_91510269c042c3e3_R1
+c_joint_temp_salinity,en,U1,temp_c_vs_tds_mg_l,21.0,1460.0,doc_4a83e45c27ffeead_R1
+c_joint_temp_salinity,en,U2,temp_c_vs_tds_mg_l,21.0,1460.0,doc_4a83e45c27ffeead_R2
+c_joint_temp_salinity,en,U4,temp_c_vs_tds_mg_l,21.0,1460.0,doc_4a83e45c27ffeead_R3
+c_joint_temp_salinity,en,U3,temp_c_vs_tds_mg_l,20.0,5333.0,doc_b1e9a493ee5eaecf_R1
+c_joint_temp_salinity,en,U7,temp_c_vs_tds_mg_l,20.0,5333.0,doc_b1e9a493ee5eaecf_R2
+c_joint_temp_salinity,en,U2,temp_c_vs_tds_mg_l,8.6,10000.0,doc_be345943f586cda2_R1
+c_joint_temp_salinity,en,U2,temp_c_vs_tds_mg_l,8.6,15000.0,doc_be345943f586cda2_R2
+c_joint_temp_salinity,en,U3,temp_c_vs_tds_mg_l,8.6,10000.0,doc_be345943f586cda2_R3
+c_joint_temp_salinity,en,U2,temp_c_vs_tds_mg_l,32.0,3328.0,doc_d39e54005684aeed_R1
+c_joint_temp_salinity,en,U1,temp_c_vs_tds_mg_l,37.0,5300.0,doc_f1412dd4408d70e9_R1
+c_joint_temp_salinity,en,U1,temp_c_vs_tds_mg_l,37.0,5300.0,doc_f1412dd4408d70e9_R2
+g_rule_flag_rates,A_conservation,A1,applicable_flag_rate_pct,21.13,71,flag_n=15;fixable_n=0
+g_rule_flag_rates,A_conservation,A2,applicable_flag_rate_pct,0.0,9,flag_n=0;fixable_n=0
+g_rule_flag_rates,A_conservation,A3,applicable_flag_rate_pct,28.9,173,flag_n=50;fixable_n=0
+g_rule_flag_rates,A_conservation,A4,applicable_flag_rate_pct,13.88,425,flag_n=59;fixable_n=0
+g_rule_flag_rates,A_conservation,A5,applicable_flag_rate_pct,37.65,85,flag_n=32;fixable_n=0
+g_rule_flag_rates,A_conservation,A6,applicable_flag_rate_pct,67.39,92,flag_n=62;fixable_n=0
+g_rule_flag_rates,A_conservation,A7,applicable_flag_rate_pct,0.0,0,flag_n=0;fixable_n=0
+g_rule_flag_rates,B_consistency,B1,applicable_flag_rate_pct,31.28,569,flag_n=178;fixable_n=1
+g_rule_flag_rates,B_consistency,B2,applicable_flag_rate_pct,86.15,325,flag_n=280;fixable_n=0
+g_rule_flag_rates,B_consistency,B3,applicable_flag_rate_pct,100.0,20,flag_n=20;fixable_n=0
+g_rule_flag_rates,B_consistency,B4,applicable_flag_rate_pct,14.1,546,flag_n=77;fixable_n=0
+g_rule_flag_rates,B_consistency,B5,applicable_flag_rate_pct,80.0,10,flag_n=8;fixable_n=0
+g_rule_flag_rates,B_consistency,B6,applicable_flag_rate_pct,2.84,141,flag_n=4;fixable_n=0
+g_rule_flag_rates,B_consistency,B7,applicable_flag_rate_pct,0.0,0,flag_n=0;fixable_n=0
+g_rule_flag_rates,C_feasibility,C1,applicable_flag_rate_pct,4.88,2851,flag_n=139;fixable_n=0
+g_rule_flag_rates,C_feasibility,C2,applicable_flag_rate_pct,86.36,22,flag_n=19;fixable_n=0
+g_rule_flag_rates,C_feasibility,C3,applicable_flag_rate_pct,0.0,2207,flag_n=0;fixable_n=0
+g_rule_flag_rates,C_feasibility,C4,applicable_flag_rate_pct,0.0,80,flag_n=0;fixable_n=1
+g_rule_flag_rates,C_feasibility,C5,applicable_flag_rate_pct,36.27,102,flag_n=37;fixable_n=0
+g_rule_flag_rates,D_provenance,D1,applicable_flag_rate_pct,26.68,2421,flag_n=646;fixable_n=0
+g_rule_flag_rates,D_provenance,D2,applicable_flag_rate_pct,0.0,0,flag_n=0;fixable_n=0
+h_stratified_flag_rates,$\leq$2015,n=330,physical_a1_c5_vs_overall_flag_rate_pct,28.79,41.52,A1_app_flag=0.0%;B1_app_flag=54.24%
+h_stratified_flag_rates,2016–2020,n=393,physical_a1_c5_vs_overall_flag_rate_pct,31.81,40.71,A1_app_flag=0.0%;B1_app_flag=32.43%
+h_stratified_flag_rates,2021–2023,n=703,physical_a1_c5_vs_overall_flag_rate_pct,27.6,43.53,A1_app_flag=22.22%;B1_app_flag=25.0%
+h_stratified_flag_rates,2024–2026*,n=1425,physical_a1_c5_vs_overall_flag_rate_pct,24.98,39.16,A1_app_flag=29.73%;B1_app_flag=30.15%
+h_stratified_flag_rates,Lab scale,n=1079,physical_a1_c5_vs_overall_flag_rate_pct,36.33,50.6,A1_app_flag=10.0%;B1_app_flag=28.16%
+h_stratified_flag_rates,Pilot scale,n=449,physical_a1_c5_vs_overall_flag_rate_pct,41.2,60.8,A1_app_flag=20.0%;B1_app_flag=40.5%
+h_stratified_flag_rates,Full scale,n=539,physical_a1_c5_vs_overall_flag_rate_pct,16.33,35.81,A1_app_flag=0.0%;B1_app_flag=24.32%

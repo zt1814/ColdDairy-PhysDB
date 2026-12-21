@@ -1,0 +1,86 @@
+panel,model_or_category,metric,value,secondary_value,ci_low,ci_high,note
+e_pareto_f1_vs_cost_consensus_verified_reference,Qwen2.5-7B-Instruct,micro_f1_pct_vs_cloud_usd_per_1k,13.1,3.241,9.0,16.91,reference_tier=consensus_verified_reference_hollow_marker
+e_pareto_f1_vs_cost_consensus_verified_reference,ColdDairy-Extractor-7B,micro_f1_pct_vs_cloud_usd_per_1k,12.06,1.056,8.9,15.61,reference_tier=consensus_verified_reference_hollow_marker
+e_pareto_f1_vs_cost_consensus_verified_reference,Qwen2.5-14B-Instruct-AWQ,micro_f1_pct_vs_cloud_usd_per_1k,61.04,9.217,53.41,67.12,reference_tier=consensus_verified_reference_hollow_marker
+e_pareto_f1_vs_cost_consensus_verified_reference,ColdDairy-Extractor-14B,micro_f1_pct_vs_cloud_usd_per_1k,19.76,8.639,14.7,25.85,reference_tier=consensus_verified_reference_hollow_marker
+e_pareto_f1_vs_cost_consensus_verified_reference,Qwen2.5-32B-Instruct-AWQ,micro_f1_pct_vs_cloud_usd_per_1k,67.89,17.758,61.52,74.32,reference_tier=consensus_verified_reference_hollow_marker
+f_anti_cheating_paired_audit,Qwen2.5-7B-Instruct,null_vs_qc_vs_unit_pct,59.28,94.54,68.47,100.0,paired_with_null_rate
+f_anti_cheating_paired_audit,ColdDairy-Extractor-7B,null_vs_qc_vs_unit_pct,71.53,96.93,84.15,100.0,paired_with_null_rate
+f_anti_cheating_paired_audit,Qwen2.5-14B-Instruct-AWQ,null_vs_qc_vs_unit_pct,80.95,97.61,93.35,100.0,paired_with_null_rate
+f_anti_cheating_paired_audit,ColdDairy-Extractor-14B,null_vs_qc_vs_unit_pct,65.12,95.64,85.28,100.0,paired_with_null_rate
+f_anti_cheating_paired_audit,Qwen2.5-32B-Instruct-AWQ,null_vs_qc_vs_unit_pct,60.27,95.5,99.88,100.0,paired_with_null_rate
+g_per_field_rounded_matrix,Qwen2.5-7B-Instruct,water_temp_c,0.0,0.0,0.0,100.0,Water temperature
+g_per_field_rounded_matrix,ColdDairy-Extractor-7B,water_temp_c,40.74,33.33,0.0,100.0,Water temperature
+g_per_field_rounded_matrix,Qwen2.5-14B-Instruct-AWQ,water_temp_c,50.0,42.42,0.0,100.0,Water temperature
+g_per_field_rounded_matrix,ColdDairy-Extractor-14B,water_temp_c,38.1,36.36,0.0,100.0,Water temperature
+g_per_field_rounded_matrix,Qwen2.5-32B-Instruct-AWQ,water_temp_c,57.53,63.64,0.0,100.0,Water temperature
+g_per_field_rounded_matrix,Qwen2.5-7B-Instruct,air_temp_c,0.0,0.0,0.0,100.0,Ambient temperature
+g_per_field_rounded_matrix,ColdDairy-Extractor-7B,air_temp_c,26.23,20.0,0.0,100.0,Ambient temperature
+g_per_field_rounded_matrix,Qwen2.5-14B-Instruct-AWQ,air_temp_c,26.09,15.0,0.0,100.0,Ambient temperature
+g_per_field_rounded_matrix,ColdDairy-Extractor-14B,air_temp_c,32.35,27.5,0.0,100.0,Ambient temperature
+g_per_field_rounded_matrix,Qwen2.5-32B-Instruct-AWQ,air_temp_c,91.89,85.0,0.0,100.0,Ambient temperature
+g_per_field_rounded_matrix,Qwen2.5-7B-Instruct,flow_m3_d,0.0,0.0,0.0,100.0,Flow rate
+g_per_field_rounded_matrix,ColdDairy-Extractor-7B,flow_m3_d,11.11,6.15,0.0,100.0,Flow rate
+g_per_field_rounded_matrix,Qwen2.5-14B-Instruct-AWQ,flow_m3_d,58.33,43.08,0.0,100.0,Flow rate
+g_per_field_rounded_matrix,ColdDairy-Extractor-14B,flow_m3_d,20.41,15.38,0.0,100.0,Flow rate
+g_per_field_rounded_matrix,Qwen2.5-32B-Instruct-AWQ,flow_m3_d,67.24,60.0,0.0,100.0,Flow rate
+g_per_field_rounded_matrix,Qwen2.5-7B-Instruct,hrt_d,0.0,0.0,0.0,100.0,Retention time (HRT)
+g_per_field_rounded_matrix,ColdDairy-Extractor-7B,hrt_d,13.04,8.82,0.0,100.0,Retention time (HRT)
+g_per_field_rounded_matrix,Qwen2.5-14B-Instruct-AWQ,hrt_d,66.67,50.0,0.0,100.0,Retention time (HRT)
+g_per_field_rounded_matrix,ColdDairy-Extractor-14B,hrt_d,36.67,32.35,0.0,100.0,Retention time (HRT)
+g_per_field_rounded_matrix,Qwen2.5-32B-Instruct-AWQ,hrt_d,73.68,61.76,0.0,100.0,Retention time (HRT)
+g_per_field_rounded_matrix,Qwen2.5-7B-Instruct,influent.TS,16.49,25.81,0.0,100.0,Influent TS
+g_per_field_rounded_matrix,ColdDairy-Extractor-7B,influent.TS,2.6,1.61,0.0,100.0,Influent TS
+g_per_field_rounded_matrix,Qwen2.5-14B-Instruct-AWQ,influent.TS,71.79,67.74,0.0,100.0,Influent TS
+g_per_field_rounded_matrix,ColdDairy-Extractor-14B,influent.TS,2.74,1.61,0.0,100.0,Influent TS
+g_per_field_rounded_matrix,Qwen2.5-32B-Instruct-AWQ,influent.TS,54.0,43.55,0.0,100.0,Influent TS
+g_per_field_rounded_matrix,Qwen2.5-7B-Instruct,influent.pH,38.71,42.11,0.0,100.0,Influent pH
+g_per_field_rounded_matrix,ColdDairy-Extractor-7B,influent.pH,20.51,14.04,0.0,100.0,Influent pH
+g_per_field_rounded_matrix,Qwen2.5-14B-Instruct-AWQ,influent.pH,65.88,49.12,0.0,100.0,Influent pH
+g_per_field_rounded_matrix,ColdDairy-Extractor-14B,influent.pH,30.38,21.05,0.0,100.0,Influent pH
+g_per_field_rounded_matrix,Qwen2.5-32B-Instruct-AWQ,influent.pH,83.67,71.93,0.0,100.0,Influent pH
+g_per_field_rounded_matrix,Qwen2.5-7B-Instruct,influent.TN,30.0,17.65,0.0,100.0,Influent TN
+g_per_field_rounded_matrix,ColdDairy-Extractor-7B,influent.TN,18.18,11.76,0.0,100.0,Influent TN
+g_per_field_rounded_matrix,Qwen2.5-14B-Instruct-AWQ,influent.TN,66.67,58.82,0.0,100.0,Influent TN
+g_per_field_rounded_matrix,ColdDairy-Extractor-14B,influent.TN,10.53,5.88,0.0,100.0,Influent TN
+g_per_field_rounded_matrix,Qwen2.5-32B-Instruct-AWQ,influent.TN,57.14,58.82,0.0,100.0,Influent TN
+g_per_field_rounded_matrix,Qwen2.5-7B-Instruct,influent.NH4_N,18.75,12.5,0.0,100.0,Influent $\mathrm{NH_4^+\text{-}N}$
+g_per_field_rounded_matrix,ColdDairy-Extractor-7B,influent.NH4_N,7.69,4.17,0.0,100.0,Influent $\mathrm{NH_4^+\text{-}N}$
+g_per_field_rounded_matrix,Qwen2.5-14B-Instruct-AWQ,influent.NH4_N,47.06,33.33,0.0,100.0,Influent $\mathrm{NH_4^+\text{-}N}$
+g_per_field_rounded_matrix,ColdDairy-Extractor-14B,influent.NH4_N,0.0,0.0,0.0,100.0,Influent $\mathrm{NH_4^+\text{-}N}$
+g_per_field_rounded_matrix,Qwen2.5-32B-Instruct-AWQ,influent.NH4_N,88.37,79.17,0.0,100.0,Influent $\mathrm{NH_4^+\text{-}N}$
+g_per_field_rounded_matrix,Qwen2.5-7B-Instruct,effluent.NH4_N,0.0,0.0,0.0,100.0,Effluent $\mathrm{NH_4^+\text{-}N}$
+g_per_field_rounded_matrix,ColdDairy-Extractor-7B,effluent.NH4_N,7.14,3.85,0.0,100.0,Effluent $\mathrm{NH_4^+\text{-}N}$
+g_per_field_rounded_matrix,Qwen2.5-14B-Instruct-AWQ,effluent.NH4_N,44.44,30.77,0.0,100.0,Effluent $\mathrm{NH_4^+\text{-}N}$
+g_per_field_rounded_matrix,ColdDairy-Extractor-14B,effluent.NH4_N,0.0,0.0,0.0,100.0,Effluent $\mathrm{NH_4^+\text{-}N}$
+g_per_field_rounded_matrix,Qwen2.5-32B-Instruct-AWQ,effluent.NH4_N,89.36,80.77,0.0,100.0,Effluent $\mathrm{NH_4^+\text{-}N}$
+g_per_field_rounded_matrix,Qwen2.5-7B-Instruct,reported_removal_pct.COD,27.03,16.67,0.0,100.0,COD removal
+g_per_field_rounded_matrix,ColdDairy-Extractor-7B,reported_removal_pct.COD,15.38,10.0,0.0,100.0,COD removal
+g_per_field_rounded_matrix,Qwen2.5-14B-Instruct-AWQ,reported_removal_pct.COD,35.9,23.33,0.0,100.0,COD removal
+g_per_field_rounded_matrix,ColdDairy-Extractor-14B,reported_removal_pct.COD,33.33,20.0,0.0,100.0,COD removal
+g_per_field_rounded_matrix,Qwen2.5-32B-Instruct-AWQ,reported_removal_pct.COD,90.91,83.33,0.0,100.0,COD removal
+g_per_field_rounded_matrix,Qwen2.5-7B-Instruct,U1.ch4_pct,43.75,50.0,0.0,100.0,Biogas $\mathrm{CH_4}$
+g_per_field_rounded_matrix,ColdDairy-Extractor-7B,U1.ch4_pct,6.67,3.57,0.0,100.0,Biogas $\mathrm{CH_4}$
+g_per_field_rounded_matrix,Qwen2.5-14B-Instruct-AWQ,U1.ch4_pct,91.23,92.86,0.0,100.0,Biogas $\mathrm{CH_4}$
+g_per_field_rounded_matrix,ColdDairy-Extractor-14B,U1.ch4_pct,46.81,39.29,0.0,100.0,Biogas $\mathrm{CH_4}$
+g_per_field_rounded_matrix,Qwen2.5-32B-Instruct-AWQ,U1.ch4_pct,53.66,39.29,0.0,100.0,Biogas $\mathrm{CH_4}$
+g_per_field_rounded_matrix,Qwen2.5-7B-Instruct,U1.bmp_or_smy,0.0,0.0,0.0,100.0,Specific $\mathrm{CH_4}$ yield
+g_per_field_rounded_matrix,ColdDairy-Extractor-7B,U1.bmp_or_smy,7.69,4.76,0.0,100.0,Specific $\mathrm{CH_4}$ yield
+g_per_field_rounded_matrix,Qwen2.5-14B-Instruct-AWQ,U1.bmp_or_smy,76.92,71.43,0.0,100.0,Specific $\mathrm{CH_4}$ yield
+g_per_field_rounded_matrix,ColdDairy-Extractor-14B,U1.bmp_or_smy,14.29,9.52,0.0,100.0,Specific $\mathrm{CH_4}$ yield
+g_per_field_rounded_matrix,Qwen2.5-32B-Instruct-AWQ,U1.bmp_or_smy,60.0,42.86,0.0,100.0,Specific $\mathrm{CH_4}$ yield
+g_per_field_rounded_matrix,Qwen2.5-7B-Instruct,U1.vfa,30.43,31.82,0.0,100.0,Volatile fatty acids
+g_per_field_rounded_matrix,ColdDairy-Extractor-7B,U1.vfa,0.0,0.0,0.0,100.0,Volatile fatty acids
+g_per_field_rounded_matrix,Qwen2.5-14B-Instruct-AWQ,U1.vfa,66.67,54.55,0.0,100.0,Volatile fatty acids
+g_per_field_rounded_matrix,ColdDairy-Extractor-14B,U1.vfa,38.71,27.27,0.0,100.0,Volatile fatty acids
+g_per_field_rounded_matrix,Qwen2.5-32B-Instruct-AWQ,U1.vfa,81.08,68.18,0.0,100.0,Volatile fatty acids
+g_per_field_rounded_matrix,Qwen2.5-7B-Instruct,U6.application_quota,15.69,10.26,0.0,100.0,Application quota
+g_per_field_rounded_matrix,ColdDairy-Extractor-7B,U6.application_quota,30.0,23.08,0.0,100.0,Application quota
+g_per_field_rounded_matrix,Qwen2.5-14B-Instruct-AWQ,U6.application_quota,75.36,66.67,0.0,100.0,Application quota
+g_per_field_rounded_matrix,ColdDairy-Extractor-14B,U6.application_quota,32.65,20.51,0.0,100.0,Application quota
+g_per_field_rounded_matrix,Qwen2.5-32B-Instruct-AWQ,U6.application_quota,74.19,58.97,0.0,100.0,Application quota
+h_error_injection_recall,cat1_np_ion_element_confusion,recall_pct,100.0,24.0,0.0,100.0,N/P ion basis
+h_error_injection_recall,cat2_unit_magnitude_and_ec_shift,recall_pct,100.0,24.0,0.0,100.0,$10^3$ & EC unit
+h_error_injection_recall,cat3_removal_concentration_mismatch,recall_pct,100.0,24.0,0.0,100.0,"$\eta$ vs. $C_{\mathrm{in}}, C_{\mathrm{out}}$"
+h_error_injection_recall,cat4_salt_conservation_and_hierarchy_inversion,recall_pct,100.0,24.0,0.0,100.0,TDS & sCOD
+h_error_injection_recall,cat5_serial_mismatch_and_blending_violation,recall_pct,100.0,24.0,0.0,100.0,Serial & blend

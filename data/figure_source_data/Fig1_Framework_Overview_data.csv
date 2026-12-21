@@ -1,0 +1,8 @@
+panel,item,value,unit_or_ci,source_artifact
+a_workflow,total_bilingual_papers,742,662 EN + 80 ZH,physdb_h1_statistics.json
+a_workflow,raw_markdown_tables,2108,tables,physdb_h1_statistics.json
+b_json_extraction,extracted_process_records,2851,"1,690 Clean + 1,161 Flag",physdb_h1_statistics.json
+c_physics_qc_wheel,physical_a1_c5_flag_rate,27.01,% (pending human TPR audit),physdb_h1_statistics.json
+c_physics_qc_wheel,synthetic_injection_recall,100.0,"% (0.0% Clean FPR, N=120)",injection_recall_report.json
+d_process_topology,cold_high_salinity_blind_spot,0.11,"% (n=3/2851, <10 C & TDS>=3000)",physdb_h1_statistics.json
+d_process_topology,flood_critical_tds_tn_freeze_thaw,5.281,"[3.011, 8.767] (-40.88%)",h3_boundary_and_cases.json
