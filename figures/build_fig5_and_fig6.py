@@ -153,7 +153,7 @@ def build_fig5(data: dict[str, Any]) -> dict[str, str]:
 
     # Single concise shift label (no 3-line paragraph!)
     ax_a.annotate(
-        "−40.9% (flood)\n−40.7% (drip)",
+        "−41.5% (flood)\n−40.6% (drip)",
         xy=(5.50, 0.16),
         xytext=(16.8, 0.30),
         arrowprops=dict(arrowstyle="-|>", color=WS_PASTEL["rose"]["dark"], lw=0.75, mutation_scale=6.5),

@@ -96,8 +96,8 @@ def main() -> int:
     print(f"  Physical flag rate (A1-C5) / Total (A1-D2)        : {db['physical_flag_rate_a1_c5_pct']}% / {db['total_flag_rate_a1_d2_pct']}%")
     print(f"  Leakage inflation (Random vs Grouped CV)          : dR2 = +{md['leakage_delta_r2_range'][0]:.2f} to +{md['leakage_delta_r2_range'][1]:.2f} (M-mech: +{md['m_mech_leakage_pp']:.2f} pp)")
     print(f"  H1 Split 2 p / H2 <10 C status                    : {md['h1_split2_m_hyb_p']} (inconclusive) / {md['h2_lt10c_status']}")
-    print(f"  Freeze-thaw flood critical TDS/TN                 : {ft['flood_critical_tds_tn']['Step1']} -> {ft['flood_critical_tds_tn']['Step2_FT']} ({ft['flood_critical_tds_tn']['contraction_pct']}%)")
-    print(f"  AR6 GHG net abatement (Pathway A -> B)            : {ft['ar6_ghg_kg_co2eq_m3']['abatement']} kg CO2-eq m-3 (-{ft['ar6_ghg_kg_co2eq_m3']['abatement_pct']}%)")
+    print(f"  Freeze-thaw flood critical TDS/TN                 : {ft['flood_critical_tds_tn']['Step1']} -> {ft['flood_critical_tds_tn']['Step2_FT']} ({ft['flood_critical_tds_tn']['marginal_shift_pct']}% marginal; {ft['flood_critical_tds_tn']['paired_median_shift_pct']}% paired)")
+    print(f"  AR6 GHG net abatement (Pathway A -> B)            : {ft['ar6_ghg_kg_co2eq_m3']['paired_median_abatement']} kg CO2-eq m-3 (-{ft['ar6_ghg_kg_co2eq_m3']['paired_median_abatement_pct']}% paired median)")
     print("\nALL CHECKS PASSED.")
     return 0
 

@@ -39,15 +39,17 @@
   },
   "freeze_thaw_and_ghg": {
     "flood_critical_tds_tn": {
-      "Step0": 6.89,
-      "Step1": 9.02,
+      "Step0": 6.892,
+      "Step1": 9.024,
       "Step2_FT": 5.281,
-      "contraction_pct": -40.9
+      "marginal_shift_pct": -41.5,
+      "paired_median_shift_pct": -40.9
     },
     "drip_critical_tds_tn": {
       "Step1": 16.76,
       "Step2_FT": 9.952,
-      "contraction_pct": -40.7
+      "marginal_shift_pct": -40.6,
+      "paired_median_shift_pct": -40.7
     },
     "sobol_total_order_top2": {
       "alpha_TDS_EC": 0.3363,
@@ -61,8 +63,8 @@
     "ar6_ghg_kg_co2eq_m3": {
       "Pathway_A": 28.01,
       "Pathway_B_net": 8.17,
-      "abatement": 19.82,
-      "abatement_pct": 70.4
+      "paired_median_abatement": 19.82,
+      "paired_median_abatement_pct": 70.4
     },
     "external_validation": {
       "n_studies": 16,
