@@ -76,7 +76,8 @@ Expected SHA-256 prefixes:
 - **Symbolic verification:** 100.0% recall and 0.0% FPR across 120 synthetic fault injections (`Youden's J = 1.000`); 27.01% physical/chemical flag rate (40.72% total including verbatim provenance), retaining 1,690 Clean-DB records.
 - **Empirical gap:** Only 0.11% (3/2,851) of published records jointly capture water temperatures < 10 °C and TDS ≥ 3,000 mg L⁻¹; Chinese engineering studies increase cold-region clean coverage by +96.4%.
 - **Validation diagnostics:** Random record splitting inflated ML `R²` by +0.34 to +0.52 vs. publication-grouped CV (Arrhenius baseline: +0.06 pp). H1 Split 2 outcome: `p = 0.191` (*inconclusive*). H2 < 10 °C extrapolation: *unestimable* (`n = 0`).
-- **Agronomic & GHG boundaries:** Spring freeze–thaw cuts the flood critical TDS/TN ratio by −40.9% (9.02 to 5.28), while drip fertigation restores tolerance to 9.95. Integrated heated AD + covered storage + drip/SRB desalination cuts AR6 net emissions by 70.4% (19.82 kg CO₂-eq m⁻³).
+- **Agronomic & GHG boundaries:** Spring freeze–thaw cuts the flood critical TDS/TN ratio by a paired median of −40.9% across 10,000 Copula realizations (marginal medians 9.024 to 5.281, or −41.5%), while drip fertigation restores tolerance to 9.952 (paired median −40.7%). Integrated heated AD + covered storage + drip/SRB desalination cuts AR6 net emissions by 70.4% (19.82 kg CO₂-eq m⁻³).
+- **TreeSHAP physical sign concordance (7 locked expectations):** `M-mono` 71.4% (5/7 strict; 5/6 active with variance), `M-xgb` 57.1% (4/7; 4/5 active), `M-hyb` 42.9% (3/7; 3/4 active).
 - **External validation:** 95.6% (43/45) empirical 90% prediction-interval coverage across 16 independent peer-reviewed engineering studies (`data/external_validation_45pts.csv`).
 
 ---
